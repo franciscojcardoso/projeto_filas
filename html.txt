@@ -1,0 +1,676 @@
+<div style="width: 100%; height: 100%; background: white; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 10px; display: inline-flex">
+    <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+        <div style="align-self: stretch; padding: 16px; background: var(--Base-Branco, white); box-shadow: 0px 1px 0px rgba(0, 0, 0, 0.10); justify-content: flex-start; align-items: center; gap: 16px; display: inline-flex">
+            <div style="width: 41.44px; height: 41.44px; background: #0D69E3; border-radius: 12.95px; justify-content: center; align-items: center; display: flex">
+                <div style="width: 20.71px; height: 20.71px; position: relative; overflow: hidden">
+                    <div style="width: 17.26px; height: 17.26px; left: 1.73px; top: 1.73px; position: absolute; outline: 1.73px white solid; outline-offset: -0.86px"></div>
+                </div>
+            </div>
+            <div style="width: 279px; align-self: stretch; justify-content: center; align-items: center; gap: 10px; display: flex">
+                <div style="width: 278px; justify-content: center; display: flex; flex-direction: column; color: #191919; font-size: 24px; font-family: Kanit; font-weight: 500; word-wrap: break-word">PROJETO FILAS</div>
+            </div>
+            <div style="flex: 1 1 0; padding-left: 16px; padding-right: 16px; padding-top: 10px; padding-bottom: 10px; justify-content: space-between; align-items: center; display: flex">
+                <div style="width: 680.01px; height: 25.90px; position: relative">
+                    <div style="width: 25.90px; height: 25.90px; padding-right: 0.02px; left: 0px; top: 0px; position: absolute; background: #E98A1E; border-radius: 5.18px; justify-content: center; align-items: center; display: inline-flex">
+                        <div style="width: 15.54px; height: 15.54px; position: relative; overflow: hidden">
+                            <div style="width: 10.36px; height: 12.95px; left: 2.59px; top: 1.29px; position: absolute; outline: 1.29px white solid; outline-offset: -0.65px"></div>
+                        </div>
+                    </div>
+                    <div style="width: 638.10px; height: 23.29px; left: 41.90px; top: 1.30px; position: absolute; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                        <div><span style="color: #333333; font-size: 15.54px; font-family: Kanit; font-weight: 600; line-height: 23.31px; word-wrap: break-word">Ambiente de Simulação</span><span style="color: #191919; font-size: 15.54px; font-family: Kanit; font-weight: 400; line-height: 23.31px; word-wrap: break-word">·</span><span style="color: #333333; font-size: 15.54px; font-family: Kanit; font-weight: 400; line-height: 23.31px; word-wrap: break-word">Os valores exibidos são projeções e não representam dados reais</span></div>
+                    </div>
+                </div>
+                <div style="height: 28.47px; justify-content: flex-start; align-items: center; gap: 15.54px; display: flex">
+                    <div style="width: 89.87px; height: 21.14px; justify-content: flex-start; align-items: center; gap: 7.76px; display: flex">
+                        <div style="width: 18.12px; height: 18.12px; position: relative; overflow: hidden">
+                            <div style="width: 15.10px; height: 15.10px; left: 1.51px; top: 1.51px; position: absolute; outline: 1.51px #2DB39E solid; outline-offset: -0.76px"></div>
+                            <div style="width: 4.53px; height: 3.02px; left: 6.80px; top: 7.55px; position: absolute; outline: 1.51px #2DB39E solid; outline-offset: -0.76px"></div>
+                        </div>
+                        <div style="width: 63.99px; height: 21.14px; position: relative">
+                            <div style="left: 0px; top: -1.44px; position: absolute; color: #2DB39E; font-size: 14.09px; font-family: Kanit; font-weight: 500; line-height: 21.14px; word-wrap: break-word">Concluída</div>
+                        </div>
+                    </div>
+                    <div style="justify-content: center; align-items: center; gap: 10px; display: flex">
+                        <div style="color: #191919; font-size: 12.85px; font-family: Kanit; font-weight: 400; line-height: 19.27px; word-wrap: break-word">Última simulação: 09/03/2026 às 08:41</div>
+                    </div>
+                    <div style="width: 28.47px; height: 28.47px; padding-top: 5.17px; padding-left: 5.17px; padding-right: 5.17px; border-radius: 5.18px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                        <div style="align-self: stretch; height: 18.12px; position: relative; overflow: hidden">
+                            <div style="width: 15.10px; height: 15.10px; left: 1.51px; top: 1.51px; position: absolute; outline: 1.51px #191919 solid; outline-offset: -0.76px"></div>
+                            <div style="width: 4.40px; height: 4.53px; left: 6.86px; top: 5.28px; position: absolute; outline: 1.51px #191919 solid; outline-offset: -0.76px"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div style="align-self: stretch; height: 1257.57px; background: var(--Base-Cor-para-o-background-body, #D6D6D6); justify-content: flex-start; align-items: flex-start; gap: 32px; display: inline-flex">
+            <div style="align-self: stretch; padding-top: 16px; background: #F6F6F6; overflow: hidden; border-right: 1.44px #E2E5EA solid; flex-direction: column; justify-content: center; align-items: center; display: inline-flex">
+                <div style="width: 309.17px; padding-top: 16px; padding-bottom: 16px; justify-content: flex-start; align-items: center; gap: 6.87px; display: inline-flex">
+                    <div style="width: 50.67px; align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: center; gap: 6.87px; display: inline-flex">
+                        <div style="width: 22.25px; height: 22.25px; padding-right: 0.02px; background: #0D69E3; border-radius: 41467952px; justify-content: center; align-items: center; display: inline-flex">
+                            <div style="width: 13.34px; height: 13.34px; position: relative; overflow: hidden">
+                                <div style="width: 11.12px; height: 11.12px; left: 1.11px; top: 1.11px; position: absolute; outline: 1.11px white solid; outline-offset: -0.56px"></div>
+                                <div style="width: 3.34px; height: 2.22px; left: 5px; top: 5.56px; position: absolute; outline: 1.11px white solid; outline-offset: -0.56px"></div>
+                            </div>
+                        </div>
+                        <div style="width: 39.50px; color: #191919; font-size: 9.79px; font-family: Kanit; font-weight: 400; line-height: 14.68px; word-wrap: break-word">Arquivos</div>
+                    </div>
+                    <div style="width: 25.76px; height: 0.86px; position: relative; background: #0D69E3"></div>
+                    <div style="width: 50.67px; flex-direction: column; justify-content: flex-start; align-items: center; gap: 6.87px; display: inline-flex">
+                        <div style="width: 22.25px; height: 22.25px; position: relative">
+                            <div style="width: 22.25px; height: 22.25px; padding-right: 0.02px; left: 0px; top: 0px; position: absolute; background: #0D69E3; border-radius: 41467952px; justify-content: center; align-items: center; display: inline-flex">
+                                <div style="width: 13.34px; height: 13.34px; position: relative; overflow: hidden">
+                                    <div style="width: 11.12px; height: 11.12px; left: 1.11px; top: 1.11px; position: absolute; outline: 1.11px white solid; outline-offset: -0.56px"></div>
+                                    <div style="width: 3.34px; height: 2.22px; left: 5px; top: 5.56px; position: absolute; outline: 1.11px white solid; outline-offset: -0.56px"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div style="align-self: stretch; height: 14.68px; position: relative">
+                            <div style="left: 0px; top: -1.24px; position: absolute; color: #191919; font-size: 9.79px; font-family: Kanit; font-weight: 400; line-height: 14.68px; word-wrap: break-word">Parâmetros</div>
+                        </div>
+                    </div>
+                    <div style="width: 25.76px; height: 0.86px; position: relative; background: #0D69E3"></div>
+                    <div style="width: 50.67px; flex-direction: column; justify-content: flex-start; align-items: center; gap: 6.87px; display: inline-flex">
+                        <div style="width: 22.25px; height: 22.25px; background: #465564; border-radius: 41467952px; justify-content: center; align-items: center; display: inline-flex">
+                            <div style="color: white; font-size: 9.79px; font-family: Kanit; font-weight: 600; line-height: 14.68px; word-wrap: break-word">3</div>
+                        </div>
+                        <div style="align-self: stretch; text-align: center; color: #191919; font-size: 9.79px; font-family: Kanit; font-weight: 400; line-height: 14.68px; word-wrap: break-word">Ajuste</div>
+                    </div>
+                    <div style="width: 25.76px; height: 0.86px; position: relative; background: #0D69E3"></div>
+                    <div style="width: 38.65px; align-self: stretch; position: relative">
+                        <div style="left: -0.20px; top: 28.13px; position: absolute; color: #191919; font-size: 9.79px; font-family: Kanit; font-weight: 400; line-height: 14.68px; word-wrap: break-word">Executar</div>
+                        <div style="width: 22.25px; height: 22.25px; left: 8.39px; top: 0px; position: absolute; background: #465564; border-radius: 41467952px; justify-content: center; align-items: center; display: inline-flex">
+                            <div style="color: white; font-size: 9.79px; font-family: Kanit; font-weight: 600; line-height: 14.68px; word-wrap: break-word">4</div>
+                        </div>
+                    </div>
+                </div>
+                <div style="align-self: stretch; height: 1px; background: rgba(0, 0, 0, 0.10)"></div>
+                <div style="width: 350.84px; flex: 1 1 0; padding-top: 20.71px; padding-left: 20.71px; padding-right: 20.71px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 16px; display: flex">
+                    <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 10.34px; display: flex">
+                        <div style="align-self: stretch; height: 25.90px; justify-content: space-between; align-items: center; display: inline-flex">
+                            <div style="width: 203.40px; height: 25.90px; justify-content: flex-start; align-items: center; gap: 10.34px; display: flex">
+                                <div style="width: 25.90px; height: 25.90px; border-radius: 48286392px; justify-content: center; align-items: center; display: flex">
+                                    <div style="text-align: center; color: black; font-size: 12.43px; font-family: Kanit; font-weight: 600; line-height: 18.65px; word-wrap: break-word">1</div>
+                                </div>
+                                <div style="width: 167.15px; height: 20.19px; justify-content: flex-start; align-items: flex-start; display: flex">
+                                    <div style="text-align: center; color: black; font-size: 13.47px; font-family: Kanit; font-weight: 500; text-transform: uppercase; line-height: 20.20px; letter-spacing: 1.08px; word-wrap: break-word">Arquivos de Entrada</div>
+                                </div>
+                            </div>
+                            <div style="width: 18.12px; height: 18.12px; position: relative; overflow: hidden">
+                                <div style="width: 9.06px; height: 4.53px; left: 4.53px; top: 6.80px; position: absolute; outline: 1.51px #191919 solid; outline-offset: -0.76px"></div>
+                            </div>
+                        </div>
+                        <div style="align-self: stretch; height: 174.89px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 10.34px; display: flex">
+                            <div style="align-self: stretch; height: 82.27px; padding-left: 15.54px; padding-right: 15.54px; background: white; border-radius: 12.95px; outline: 1.44px #0D69E3 solid; outline-offset: -1.44px; justify-content: flex-start; align-items: center; gap: 12.95px; display: inline-flex">
+                                <div style="width: 20.71px; height: 20.71px; position: relative; overflow: hidden">
+                                    <div style="width: 13.81px; height: 17.26px; left: 3.45px; top: 1.73px; position: absolute; outline: 1.73px #0D69E3 solid; outline-offset: -0.86px"></div>
+                                    <div style="width: 5.18px; height: 5.18px; left: 12.08px; top: 1.73px; position: absolute; outline: 1.73px #0D69E3 solid; outline-offset: -0.86px"></div>
+                                </div>
+                                <div style="flex: 1 1 0; height: 53.49px; position: relative">
+                                    <div style="width: 210.73px; height: 22.40px; left: 0px; top: 0px; position: absolute; overflow: hidden; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                        <div style="flex: 1 1 0; color: #465564; font-size: 14.92px; font-family: Kanit; font-weight: 500; line-height: 22.38px; word-wrap: break-word">setores.csv</div>
+                                    </div>
+                                    <div style="left: 0px; top: 29.59px; position: absolute; color: #0D69E3; font-size: 12.43px; font-family: Kanit; font-weight: 500; line-height: 18.65px; word-wrap: break-word">Carregado com sucesso</div>
+                                </div>
+                                <div style="width: 18.12px; height: 18.12px; position: relative; overflow: hidden">
+                                    <div style="width: 15.10px; height: 15.10px; left: 1.51px; top: 1.51px; position: absolute; outline: 1.51px #0D69E3 solid; outline-offset: -0.76px"></div>
+                                    <div style="width: 4.53px; height: 3.02px; left: 6.80px; top: 7.55px; position: absolute; outline: 1.51px #0D69E3 solid; outline-offset: -0.76px"></div>
+                                </div>
+                            </div>
+                            <div style="align-self: stretch; height: 82.27px; padding-left: 15.54px; padding-right: 15.54px; background: white; border-radius: 12.95px; outline: 1.44px #0D69E3 solid; outline-offset: -1.44px; justify-content: flex-start; align-items: center; gap: 12.95px; display: inline-flex">
+                                <div style="width: 20.71px; height: 20.71px; position: relative; overflow: hidden">
+                                    <div style="width: 13.81px; height: 17.26px; left: 3.45px; top: 1.73px; position: absolute; outline: 1.73px #0D69E3 solid; outline-offset: -0.86px"></div>
+                                    <div style="width: 5.18px; height: 5.18px; left: 12.08px; top: 1.73px; position: absolute; outline: 1.73px #0D69E3 solid; outline-offset: -0.86px"></div>
+                                </div>
+                                <div style="flex: 1 1 0; height: 53.49px; position: relative">
+                                    <div style="width: 210.73px; height: 22.40px; left: 0px; top: 0px; position: absolute; overflow: hidden; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                        <div style="flex: 1 1 0; color: #465564; font-size: 14.92px; font-family: Kanit; font-weight: 500; line-height: 22.38px; word-wrap: break-word">matriz.csv</div>
+                                    </div>
+                                    <div style="left: 0px; top: 29.59px; position: absolute; color: #0D69E3; font-size: 12.43px; font-family: Kanit; font-weight: 500; line-height: 18.65px; word-wrap: break-word">Carregado com sucesso</div>
+                                </div>
+                                <div style="width: 18.12px; height: 18.12px; position: relative; overflow: hidden">
+                                    <div style="width: 15.10px; height: 15.10px; left: 1.51px; top: 1.51px; position: absolute; outline: 1.51px #0D69E3 solid; outline-offset: -0.76px"></div>
+                                    <div style="width: 4.53px; height: 3.02px; left: 6.80px; top: 7.55px; position: absolute; outline: 1.51px #0D69E3 solid; outline-offset: -0.76px"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 10.34px; display: flex">
+                        <div style="align-self: stretch; height: 25.90px; justify-content: space-between; align-items: center; display: inline-flex">
+                            <div style="width: 196.21px; height: 25.90px; justify-content: flex-start; align-items: center; gap: 10.34px; display: flex">
+                                <div style="width: 25.90px; height: 25.90px; border-radius: 48286392px; justify-content: center; align-items: center; display: flex">
+                                    <div style="text-align: center; color: black; font-size: 12.43px; font-family: Kanit; font-weight: 600; line-height: 18.65px; word-wrap: break-word">2</div>
+                                </div>
+                                <div style="width: 159.96px; height: 20.19px; justify-content: flex-start; align-items: flex-start; display: flex">
+                                    <div style="text-align: center; color: black; font-size: 13.47px; font-family: Kanit; font-weight: 500; text-transform: uppercase; line-height: 20.20px; letter-spacing: 1.08px; word-wrap: break-word">Parâmetros Globais</div>
+                                </div>
+                            </div>
+                            <div style="width: 18.12px; height: 18.12px; position: relative; overflow: hidden">
+                                <div style="width: 9.06px; height: 4.53px; left: 4.53px; top: 6.80px; position: absolute; outline: 1.51px #191919 solid; outline-offset: -0.76px"></div>
+                            </div>
+                        </div>
+                        <div style="align-self: stretch; height: 191.87px; padding-top: 19.56px; padding-bottom: 1.44px; padding-left: 19.56px; padding-right: 19.56px; background: white; border-radius: 12.95px; outline: 1.44px #E2E5EA solid; outline-offset: -1.44px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 15.54px; display: flex">
+                            <div style="align-self: stretch; height: 68.60px; position: relative">
+                                <div style="width: 128.66px; height: 68.60px; left: 0px; top: 0px; position: absolute; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 5.17px; display: inline-flex">
+                                    <div style="align-self: stretch; height: 20.19px; justify-content: flex-start; align-items: center; gap: 5.18px; display: inline-flex">
+                                        <div style="color: #191919; font-size: 13.47px; font-family: Kanit; font-weight: 500; line-height: 20.20px; word-wrap: break-word">Duração (h)</div>
+                                    </div>
+                                    <div style="align-self: stretch; height: 43.24px; padding-left: 12.95px; padding-right: 12.95px; padding-top: 7.77px; padding-bottom: 7.77px; background: white; overflow: hidden; border-radius: 5.18px; outline: 1.44px #E2E5EA solid; outline-offset: -1.44px; justify-content: flex-start; align-items: center; display: inline-flex">
+                                        <div style="color: #333333; font-size: 16.58px; font-family: Kanit; font-weight: 400; line-height: 24.87px; word-wrap: break-word">8760</div>
+                                    </div>
+                                </div>
+                                <div style="width: 128.68px; height: 68.60px; left: 141.61px; top: 0px; position: absolute; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 5.17px; display: inline-flex">
+                                    <div style="align-self: stretch; height: 20.19px; position: relative">
+                                        <div style="left: 0px; top: 1.30px; position: absolute; color: #191919; font-size: 13.47px; font-family: Kanit; font-weight: 500; line-height: 20.20px; word-wrap: break-word">Taxa chegada/h</div>
+                                        <div style="width: 15.54px; height: 15.54px; left: 101.54px; top: 2.32px; position: absolute; overflow: hidden">
+                                            <div style="width: 12.95px; height: 12.95px; left: 1.29px; top: 1.29px; position: absolute; outline: 1.29px #4EC6E0 solid; outline-offset: -0.65px"></div>
+                                        </div>
+                                    </div>
+                                    <div style="align-self: stretch; height: 43.24px; padding-left: 12.95px; padding-right: 12.95px; padding-top: 7.77px; padding-bottom: 7.77px; background: white; overflow: hidden; border-radius: 5.18px; outline: 1.44px #E2E5EA solid; outline-offset: -1.44px; justify-content: flex-start; align-items: center; display: inline-flex">
+                                        <div style="color: #333333; font-size: 16.58px; font-family: Kanit; font-weight: 400; line-height: 24.87px; word-wrap: break-word">1</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div style="align-self: stretch; height: 68.60px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 5.17px; display: flex">
+                                <div style="align-self: stretch; height: 20.19px; position: relative">
+                                    <div style="left: 0px; top: 1.30px; position: absolute; color: #191919; font-size: 13.47px; font-family: Kanit; font-weight: 500; line-height: 20.20px; word-wrap: break-word">Nome do cenário</div>
+                                    <div style="width: 15.54px; height: 15.54px; left: 108.31px; top: 2.32px; position: absolute; overflow: hidden">
+                                        <div style="width: 12.95px; height: 12.95px; left: 1.29px; top: 1.29px; position: absolute; outline: 1.29px #4EC6E0 solid; outline-offset: -0.65px"></div>
+                                    </div>
+                                </div>
+                                <div style="align-self: stretch; height: 43.24px; padding-left: 12.95px; padding-right: 12.95px; padding-top: 7.77px; padding-bottom: 7.77px; background: white; overflow: hidden; border-radius: 5.18px; outline: 1.44px #E2E5EA solid; outline-offset: -1.44px; justify-content: flex-start; align-items: center; display: inline-flex">
+                                    <div style="color: #333333; font-size: 16.58px; font-family: Kanit; font-weight: 400; line-height: 24.87px; word-wrap: break-word">teste_base_2</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="align-self: stretch; justify-content: space-between; align-items: center; display: inline-flex">
+                        <div style="width: 126.68px; height: 25.90px; justify-content: flex-start; align-items: center; gap: 10.34px; display: flex">
+                            <div style="width: 25.90px; height: 25.90px; border-radius: 48286392px; justify-content: center; align-items: center; display: flex">
+                                <div style="text-align: center; color: #191919; font-size: 12.43px; font-family: Kanit; font-weight: 600; line-height: 18.65px; word-wrap: break-word">3</div>
+                            </div>
+                            <div style="width: 90.44px; height: 20.19px; justify-content: flex-start; align-items: flex-start; display: flex">
+                                <div style="text-align: center; color: black; font-size: 13.47px; font-family: Kanit; font-weight: 500; text-transform: uppercase; line-height: 20.20px; letter-spacing: 1.08px; word-wrap: break-word">Ajuste Fino</div>
+                            </div>
+                        </div>
+                        <div style="width: 18.12px; height: 18.12px; position: relative; overflow: hidden">
+                            <div style="width: 9.06px; height: 4.53px; left: 4.53px; top: 6.80px; position: absolute; outline: 1.51px #191919 solid; outline-offset: -0.76px"></div>
+                        </div>
+                    </div>
+                </div>
+                <div style="align-self: stretch; height: 1px; background: rgba(0, 0, 0, 0.10)"></div>
+                <div style="width: 350.84px; padding-top: 22.15px; padding-bottom: 32px; padding-left: 20.71px; padding-right: 20.71px; border-top: 1.44px #E2E5EA solid; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 10.34px; display: flex">
+                    <div style="align-self: stretch; height: 50.14px; padding-right: 0.02px; background: #0D69E3; border-radius: 12.95px; justify-content: center; align-items: center; gap: 10.34px; display: inline-flex">
+                        <div style="width: 20.71px; height: 20.71px; position: relative; overflow: hidden">
+                            <div style="width: 12.08px; height: 15.53px; left: 5.18px; top: 2.59px; position: absolute; outline: 1.73px white solid; outline-offset: -0.86px"></div>
+                        </div>
+                        <div style="width: 143.52px; height: 24.24px; justify-content: flex-start; align-items: flex-start; display: flex">
+                            <div style="text-align: center; color: white; font-size: 16.16px; font-family: Kanit; font-weight: 500; line-height: 24.25px; word-wrap: break-word">Executar simulação</div>
+                        </div>
+                    </div>
+                    <div style="align-self: stretch; height: 45.31px; padding-right: -0.02px; justify-content: flex-start; align-items: flex-start; gap: 10.34px; display: inline-flex">
+                        <div style="flex: 1 1 0; height: 45.31px; position: relative; border-radius: 12.95px; outline: 1.44px #E2E5EA solid; outline-offset: -1.44px">
+                            <div style="width: 18.12px; height: 18.12px; left: 38.90px; top: 13.58px; position: absolute; overflow: hidden">
+                                <div style="width: 10.57px; height: 12.08px; left: 3.78px; top: 4.53px; position: absolute; outline: 1.51px #191919 solid; outline-offset: -0.76px"></div>
+                                <div style="width: 6.04px; height: 3.02px; left: 6.04px; top: 1.51px; position: absolute; outline: 1.51px #191919 solid; outline-offset: -0.76px"></div>
+                            </div>
+                            <div style="left: 64.78px; top: 11.78px; position: absolute; text-align: center; color: #191919; font-size: 14.51px; font-family: Kanit; font-weight: 500; line-height: 21.76px; word-wrap: break-word">Limpar</div>
+                        </div>
+                        <div style="flex: 1 1 0; height: 45.31px; position: relative; border-radius: 12.95px; outline: 1.44px #E2E5EA solid; outline-offset: -1.44px">
+                            <div style="width: 18.12px; height: 18.12px; left: 30.13px; top: 13.58px; position: absolute; overflow: hidden">
+                                <div style="width: 13.59px; height: 13.59px; left: 2.27px; top: 2.27px; position: absolute; outline: 1.51px #191919 solid; outline-offset: -0.76px"></div>
+                                <div style="width: 3.78px; height: 3.78px; left: 2.27px; top: 2.27px; position: absolute; outline: 1.51px #191919 solid; outline-offset: -0.76px"></div>
+                            </div>
+                            <div style="left: 56.01px; top: 11.78px; position: absolute; text-align: center; color: #191919; font-size: 14.51px; font-family: Kanit; font-weight: 500; line-height: 21.76px; word-wrap: break-word">Restaurar</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style="flex: 1 1 0; align-self: stretch; padding-top: 32px; padding-bottom: 32px; padding-right: 32px; justify-content: center; align-items: flex-start; gap: 10px; display: flex">
+                <div style="flex: 1 1 0; align-self: stretch; border-radius: 4px; outline: 1px var(--Base-Borda-de-campos, #CFD4D9) solid; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="align-self: stretch; flex: 1 1 0; padding-top: 32px; padding-left: 10px; padding-right: 10px; background: var(--Base-Branco, white); box-shadow: 0px 10.075563430786133px 20.151126861572266px rgba(0, 0, 0, 0.10); overflow: hidden; border-radius: 4.03px; outline: 1.01px rgba(0, 0, 0, 0.10) solid; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                        <div style="align-self: stretch; padding-left: 31px; padding-right: 31px; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 28px; display: flex">
+                            <div style="width: 1846.32px; justify-content: space-between; align-items: flex-start; display: inline-flex">
+                                <div style="flex: 1 1 0; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 5.17px; display: inline-flex">
+                                    <div style="align-self: stretch; height: 41.96px; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                        <div style="flex: 1 1 0; color: #465564; font-size: 27.98px; font-family: Kanit; font-weight: 500; line-height: 41.96px; word-wrap: break-word">Simulação de Cenário Operacional</div>
+                                    </div>
+                                    <div style="align-self: stretch; justify-content: center; align-items: center; gap: 10px; display: inline-flex">
+                                        <div style="flex: 1 1 0; color: #191919; font-size: 16.16px; font-family: Kanit; font-weight: 400; line-height: 25.86px; word-wrap: break-word">Projeções geradas a partir dos arquivos de entrada e parâmetros definidos. Não representam monitoramento em tempo real.</div>
+                                    </div>
+                                </div>
+                                <div style="width: 251.97px; height: 50.14px; position: relative; background: linear-gradient(135deg, #008241 0%, #0AB14B 100%); box-shadow: 0px 2.5902841091156006px 10.361136436462402px rgba(0, 130, 65, 0.25); border-radius: 12.95px">
+                                    <div style="width: 20.71px; height: 20.71px; left: 20.71px; top: 14.71px; position: absolute; overflow: hidden">
+                                        <div style="width: 15.53px; height: 5.18px; left: 2.59px; top: 12.94px; position: absolute; outline: 1.73px white solid; outline-offset: -0.86px"></div>
+                                        <div style="width: 8.63px; height: 4.31px; left: 6.04px; top: 8.63px; position: absolute; outline: 1.73px white solid; outline-offset: -0.86px"></div>
+                                    </div>
+                                    <div style="width: 148.45px; height: 24.24px; left: 51.76px; top: 12.95px; position: absolute; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                        <div style="text-align: center; color: white; font-size: 16.16px; font-family: Kanit; font-weight: 500; line-height: 24.25px; letter-spacing: 0.65px; word-wrap: break-word">Exportar resultado</div>
+                                    </div>
+                                    <div style="width: 18.12px; height: 18.12px; left: 213.14px; top: 16.01px; position: absolute; overflow: hidden">
+                                        <div style="width: 9.06px; height: 4.53px; left: 4.53px; top: 6.80px; position: absolute; outline: 1.51px white solid; outline-offset: -0.76px"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div style="align-self: stretch; height: 130.80px; padding-top: 22.15px; padding-bottom: 1.44px; padding-left: 22.15px; padding-right: 22.15px; background: white; border-radius: 18.13px; outline: 1.44px #E2E5EA solid; outline-offset: -1.44px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 15.54px; display: flex">
+                                <div style="align-self: stretch; height: 25.50px; justify-content: flex-start; align-items: center; gap: 10.34px; display: inline-flex">
+                                    <div style="width: 146.90px; height: 25.50px; position: relative">
+                                        <div style="left: 0px; top: -0.14px; position: absolute; color: #465564; font-size: 16.99px; font-family: Kanit; font-weight: 500; line-height: 25.49px; word-wrap: break-word">Resumo do cenário</div>
+                                    </div>
+                                    <div style="width: 20.71px; height: 20.71px; padding-top: 2.59px; padding-left: 2.59px; padding-right: 2.59px; border-radius: 5.18px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                        <div style="align-self: stretch; height: 15.54px; position: relative; overflow: hidden">
+                                            <div style="width: 12.95px; height: 12.95px; left: 1.29px; top: 1.29px; position: absolute; outline: 1.29px #CFD4D9 solid; outline-offset: -0.65px"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div style="align-self: stretch; height: 45.46px; position: relative">
+                                    <div style="width: 283.07px; height: 45.46px; left: 0px; top: 0px; position: absolute; justify-content: flex-start; align-items: flex-start; gap: 10.34px; display: inline-flex">
+                                        <div style="width: 18.12px; height: 18.12px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                            <div style="align-self: stretch; height: 18.12px; position: relative; overflow: hidden">
+                                                <div style="width: 12.08px; height: 15.10px; left: 3.02px; top: 1.51px; position: absolute; outline: 1.51px #191919 solid; outline-offset: -0.76px"></div>
+                                            </div>
+                                        </div>
+                                        <div style="width: 96.69px; height: 45.46px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 2.59px; display: inline-flex">
+                                            <div style="align-self: stretch; height: 18.64px; position: relative">
+                                                <div style="left: 0px; top: -2.73px; position: absolute; color: #191919; font-size: 12.43px; font-family: Kanit; font-weight: 400; line-height: 18.65px; word-wrap: break-word">Cenário</div>
+                                            </div>
+                                            <div style="align-self: stretch; height: 24.24px; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                                <div style="color: #465564; font-size: 16.16px; font-family: Kanit; font-weight: 500; line-height: 24.25px; word-wrap: break-word">teste_base_2</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div style="width: 283.09px; height: 45.46px; left: 303.77px; top: 0px; position: absolute; justify-content: flex-start; align-items: flex-start; gap: 10.34px; display: inline-flex">
+                                        <div style="width: 18.12px; height: 18.12px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                            <div style="align-self: stretch; height: 18.12px; position: relative; overflow: hidden">
+                                                <div style="width: 15.10px; height: 15.10px; left: 1.51px; top: 1.51px; position: absolute; outline: 1.51px #191919 solid; outline-offset: -0.76px"></div>
+                                                <div style="width: 3.02px; height: 6.04px; left: 9.06px; top: 4.53px; position: absolute; outline: 1.51px #191919 solid; outline-offset: -0.76px"></div>
+                                            </div>
+                                        </div>
+                                        <div style="width: 100.58px; height: 45.46px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 2.59px; display: inline-flex">
+                                            <div style="align-self: stretch; height: 18.64px; position: relative">
+                                                <div style="left: 0px; top: -2.73px; position: absolute; color: #191919; font-size: 12.43px; font-family: Kanit; font-weight: 400; line-height: 18.65px; word-wrap: break-word">Duração simulada</div>
+                                            </div>
+                                            <div style="align-self: stretch; height: 24.24px; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                                <div style="flex: 1 1 0; color: #465564; font-size: 16.16px; font-family: Kanit; font-weight: 500; line-height: 24.25px; word-wrap: break-word">8.760 h</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div style="width: 283.09px; height: 45.46px; left: 607.57px; top: 0px; position: absolute; justify-content: flex-start; align-items: flex-start; gap: 10.34px; display: inline-flex">
+                                        <div style="width: 18.12px; height: 18.12px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                            <div style="align-self: stretch; height: 18.12px; position: relative; overflow: hidden">
+                                                <div style="width: 3.02px; height: 3.02px; left: 9.06px; top: 7.55px; position: absolute; outline: 1.51px #191919 solid; outline-offset: -0.76px"></div>
+                                                <div style="width: 15.10px; height: 11.33px; left: 1.51px; top: 3.02px; position: absolute; outline: 1.51px #191919 solid; outline-offset: -0.76px"></div>
+                                            </div>
+                                        </div>
+                                        <div style="width: 91.65px; height: 45.46px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 2.59px; display: inline-flex">
+                                            <div style="align-self: stretch; height: 18.64px; position: relative">
+                                                <div style="left: 0px; top: -2.73px; position: absolute; color: #191919; font-size: 12.43px; font-family: Kanit; font-weight: 400; line-height: 18.65px; word-wrap: break-word">Taxa de chegada</div>
+                                            </div>
+                                            <div style="align-self: stretch; height: 24.24px; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                                <div style="flex: 1 1 0; color: #465564; font-size: 16.16px; font-family: Kanit; font-weight: 500; line-height: 24.25px; word-wrap: break-word">1/h</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div style="width: 283.07px; height: 45.46px; left: 911.37px; top: 0px; position: absolute; justify-content: flex-start; align-items: flex-start; gap: 10.34px; display: inline-flex">
+                                        <div style="width: 18.12px; height: 18.12px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                            <div style="align-self: stretch; height: 18.12px; position: relative; overflow: hidden">
+                                                <div style="width: 12.08px; height: 15.10px; left: 3.02px; top: 1.51px; position: absolute; outline: 1.51px #191919 solid; outline-offset: -0.76px"></div>
+                                                <div style="width: 4.53px; height: 4.53px; left: 10.57px; top: 1.51px; position: absolute; outline: 1.51px #191919 solid; outline-offset: -0.76px"></div>
+                                            </div>
+                                        </div>
+                                        <div style="width: 160.88px; height: 45.46px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 2.59px; display: inline-flex">
+                                            <div style="align-self: stretch; height: 18.64px; position: relative">
+                                                <div style="left: 0px; top: -2.73px; position: absolute; color: #191919; font-size: 12.43px; font-family: Kanit; font-weight: 400; line-height: 18.65px; word-wrap: break-word">Arquivos</div>
+                                            </div>
+                                            <div style="align-self: stretch; height: 24.24px; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                                <div style="color: #2DB39E; font-size: 16.16px; font-family: Kanit; font-weight: 500; line-height: 24.25px; word-wrap: break-word">setores.csv, matriz.csv</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div style="width: 283.09px; height: 45.46px; left: 1215.14px; top: 0px; position: absolute; justify-content: flex-start; align-items: flex-start; gap: 10.34px; display: inline-flex">
+                                        <div style="width: 18.12px; height: 18.12px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                            <div style="align-self: stretch; height: 18.12px; position: relative; overflow: hidden"></div>
+                                        </div>
+                                        <div style="width: 96.10px; height: 45.46px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 2.59px; display: inline-flex">
+                                            <div style="align-self: stretch; height: 18.64px; position: relative">
+                                                <div style="left: 0px; top: -2.73px; position: absolute; color: #191919; font-size: 12.43px; font-family: Kanit; font-weight: 400; line-height: 18.65px; word-wrap: break-word">Ajuste fino</div>
+                                            </div>
+                                            <div style="align-self: stretch; height: 24.24px; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                                <div style="color: #191919; font-size: 16.16px; font-family: Kanit; font-weight: 500; line-height: 24.25px; word-wrap: break-word">Não aplicado</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div style="width: 283.09px; height: 45.46px; left: 1518.94px; top: 0px; position: absolute; justify-content: flex-start; align-items: flex-start; gap: 10.34px; display: inline-flex">
+                                        <div style="width: 18.12px; height: 18.12px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                            <div style="align-self: stretch; height: 18.12px; position: relative; overflow: hidden">
+                                                <div style="width: 15.10px; height: 15.10px; left: 1.51px; top: 1.51px; position: absolute; outline: 1.51px #191919 solid; outline-offset: -0.76px"></div>
+                                                <div style="width: 4.53px; height: 3.02px; left: 6.80px; top: 7.55px; position: absolute; outline: 1.51px #191919 solid; outline-offset: -0.76px"></div>
+                                            </div>
+                                        </div>
+                                        <div style="width: 73.39px; height: 45.46px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 2.59px; display: inline-flex">
+                                            <div style="align-self: stretch; height: 18.64px; position: relative">
+                                                <div style="left: 0px; top: -2.73px; position: absolute; color: #191919; font-size: 12.43px; font-family: Kanit; font-weight: 400; line-height: 18.65px; word-wrap: break-word">Status</div>
+                                            </div>
+                                            <div style="align-self: stretch; height: 24.24px; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                                <div style="color: #2DB39E; font-size: 16.16px; font-family: Kanit; font-weight: 500; line-height: 24.25px; word-wrap: break-word">Concluída</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div style="width: 1846.32px; height: 53px; border-bottom: 1.44px #CFD4D9 solid; justify-content: flex-start; align-items: flex-start; gap: 5.17px; display: inline-flex">
+                                <div style="width: 203.13px; height: 52.84px; position: relative; border-bottom: 1.44px #008241 solid">
+                                    <div style="width: 20.71px; height: 20.71px; left: 20.71px; top: 15.33px; position: absolute; overflow: hidden">
+                                        <div style="width: 13.81px; height: 17.26px; left: 3.45px; top: 1.73px; position: absolute; outline: 1.73px #008241 solid; outline-offset: -0.86px"></div>
+                                    </div>
+                                    <div style="left: 51.76px; top: 12.81px; position: absolute; text-align: center; color: #008241; font-size: 16.99px; font-family: Kanit; font-weight: 500; line-height: 25.49px; word-wrap: break-word">Visão do Cenário</div>
+                                </div>
+                                <div style="width: 287.52px; height: 52.84px; position: relative; border-bottom: 1.44px rgba(0, 0, 0, 0) solid">
+                                    <div style="width: 20.71px; height: 20.71px; left: 20.71px; top: 15.33px; position: absolute; overflow: hidden">
+                                        <div style="width: 15.53px; height: 15.53px; left: 2.59px; top: 2.59px; position: absolute; outline: 1.73px #191919 solid; outline-offset: -0.86px"></div>
+                                    </div>
+                                    <div style="left: 51.76px; top: 12.81px; position: absolute; text-align: center; color: #191919; font-size: 16.99px; font-family: Kanit; font-weight: 400; line-height: 25.49px; word-wrap: break-word">Detalhamento da Simulação</div>
+                                </div>
+                                <div style="width: 261.86px; height: 52.84px; position: relative; border-bottom: 1.44px rgba(0, 0, 0, 0) solid">
+                                    <div style="width: 20.71px; height: 20.71px; left: 20.71px; top: 15.33px; position: absolute; overflow: hidden">
+                                        <div style="width: 5.18px; height: 5.18px; left: 1.73px; top: 2.59px; position: absolute; outline: 1.73px #191919 solid; outline-offset: -0.86px"></div>
+                                        <div style="width: 6.04px; height: 7.77px; left: 10.35px; top: 5.18px; position: absolute; outline: 1.73px #191919 solid; outline-offset: -0.86px"></div>
+                                        <div style="width: 2.59px; height: 5.18px; left: 10.35px; top: 2.59px; position: absolute; outline: 1.73px #191919 solid; outline-offset: -0.86px"></div>
+                                        <div style="width: 5.18px; height: 5.18px; left: 13.81px; top: 12.94px; position: absolute; outline: 1.73px #191919 solid; outline-offset: -0.86px"></div>
+                                        <div style="width: 6.04px; height: 7.77px; left: 4.31px; top: 7.77px; position: absolute; outline: 1.73px #191919 solid; outline-offset: -0.86px"></div>
+                                        <div style="width: 2.59px; height: 5.18px; left: 7.77px; top: 12.94px; position: absolute; outline: 1.73px #191919 solid; outline-offset: -0.86px"></div>
+                                    </div>
+                                    <div style="left: 51.76px; top: 12.81px; position: absolute; text-align: center; color: #191919; font-size: 16.99px; font-family: Kanit; font-weight: 400; line-height: 25.49px; word-wrap: break-word">Comparação de Cenários</div>
+                                </div>
+                            </div>
+                            <div style="align-self: stretch; height: 804.92px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 25.90px; display: flex">
+                                <div style="align-self: stretch; justify-content: flex-start; align-items: center; gap: 31px; display: inline-flex">
+                                    <div style="flex: 1 1 0; height: 219.97px; padding: 17px; background: white; border-radius: 18.13px; outline: 1.44px #CFD4D9 solid; outline-offset: -1.44px; flex-direction: column; justify-content: space-between; align-items: flex-start; display: inline-flex">
+                                        <div style="align-self: stretch; justify-content: space-between; align-items: center; display: inline-flex">
+                                            <div style="height: 51.81px; padding-right: 8px; justify-content: flex-start; align-items: flex-start; gap: 8px; display: flex">
+                                                <div style="width: 51.81px; height: 51.81px; background: #EBF5F0; border-radius: 12.95px; justify-content: center; align-items: center; display: flex">
+                                                    <div style="width: 25.90px; height: 25.90px; position: relative; overflow: hidden">
+                                                        <div style="width: 15.11px; height: 6.48px; left: 2.16px; top: 16.19px; position: absolute; outline: 2.16px #008241 solid; outline-offset: -1.08px"></div>
+                                                        <div style="width: 8.63px; height: 8.63px; left: 5.40px; top: 3.24px; position: absolute; outline: 2.16px #008241 solid; outline-offset: -1.08px"></div>
+                                                        <div style="width: 3.24px; height: 6.34px; left: 20.51px; top: 16.33px; position: absolute; outline: 2.16px #008241 solid; outline-offset: -1.08px"></div>
+                                                        <div style="width: 3.25px; height: 8.36px; left: 17.27px; top: 3.38px; position: absolute; outline: 2.16px #008241 solid; outline-offset: -1.08px"></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div style="width: 98.15px; height: 22.26px; padding-left: 10.34px; background: rgba(233, 138, 30, 0.08); border-radius: 48286392px; justify-content: flex-start; align-items: center; gap: 5.17px; display: flex">
+                                                <div style="width: 12.95px; height: 12.95px; position: relative; overflow: hidden">
+                                                    <div style="width: 8.63px; height: 10.79px; left: 2.16px; top: 1.08px; position: absolute; outline: 1.08px #D97B0D solid; outline-offset: -0.54px"></div>
+                                                </div>
+                                                <div style="width: 59.34px; height: 17.09px; position: relative">
+                                                    <div style="left: 0px; top: -1.44px; position: absolute; color: #D97B0D; font-size: 11.40px; font-family: Kanit; font-weight: 500; line-height: 17.10px; letter-spacing: 0.46px; word-wrap: break-word">Estimativa</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div style="align-self: stretch; height: 18.84px; position: relative">
+                                            <div style="left: 0px; top: -0.14px; position: absolute; color: #191919; font-size: 13.47px; font-family: Kanit; font-weight: 400; line-height: 18.86px; word-wrap: break-word">Atendimentos estimados no cenário</div>
+                                        </div>
+                                        <div style="align-self: stretch; height: 37.28px; position: relative">
+                                            <div style="left: 0px; top: -1.87px; position: absolute; color: #465564; font-size: 31.08px; font-family: Kanit; font-weight: 500; line-height: 37.30px; word-wrap: break-word">12.847</div>
+                                        </div>
+                                        <div style="align-self: stretch; height: 26.31px; justify-content: flex-start; align-items: center; gap: 10.34px; display: inline-flex">
+                                            <div style="width: 55.49px; height: 26.31px; position: relative; background: #EBF5F0; border-radius: 48286392px">
+                                                <div style="left: 10.34px; top: 1.15px; position: absolute; color: #008241; font-size: 14.09px; font-family: Kanit; font-weight: 500; line-height: 21.14px; word-wrap: break-word">+3,2%</div>
+                                            </div>
+                                            <div style="width: 220.31px; height: 20.19px; justify-content: flex-start; align-items: flex-start; display: flex">
+                                                <div style="color: #191919; font-size: 13.47px; font-family: Kanit; font-weight: 400; line-height: 20.20px; word-wrap: break-word">Total projetado no período simulado</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div style="flex: 1 1 0; height: 219.97px; padding: 17px; background: white; border-radius: 18.13px; outline: 1.44px #CFD4D9 solid; outline-offset: -1.44px; flex-direction: column; justify-content: space-between; align-items: flex-start; display: inline-flex">
+                                        <div style="align-self: stretch; justify-content: space-between; align-items: center; display: inline-flex">
+                                            <div style="width: 51.81px; height: 51.81px; background: #EAF4FC; border-radius: 12.95px; justify-content: center; align-items: center; display: flex">
+                                                <div style="width: 25.90px; height: 25.90px; position: relative; overflow: hidden">
+                                                    <div style="width: 21.59px; height: 21.59px; left: 2.16px; top: 2.16px; position: absolute; outline: 2.16px #4EC6E0 solid; outline-offset: -1.08px"></div>
+                                                    <div style="width: 4.32px; height: 8.63px; left: 12.95px; top: 6.48px; position: absolute; outline: 2.16px #4EC6E0 solid; outline-offset: -1.08px"></div>
+                                                </div>
+                                            </div>
+                                            <div style="width: 98.15px; height: 22.26px; padding-left: 10.34px; background: rgba(233, 138, 30, 0.08); border-radius: 48286392px; justify-content: flex-start; align-items: center; gap: 5.17px; display: flex">
+                                                <div style="width: 12.95px; height: 12.95px; position: relative; overflow: hidden">
+                                                    <div style="width: 8.63px; height: 10.79px; left: 2.16px; top: 1.08px; position: absolute; outline: 1.08px #D97B0D solid; outline-offset: -0.54px"></div>
+                                                </div>
+                                                <div style="width: 59.34px; height: 17.09px; position: relative">
+                                                    <div style="left: 0px; top: -1.44px; position: absolute; color: #D97B0D; font-size: 11.40px; font-family: Kanit; font-weight: 500; line-height: 17.10px; letter-spacing: 0.46px; word-wrap: break-word">Estimativa</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div style="align-self: stretch; height: 18.84px; position: relative">
+                                            <div style="left: 0px; top: -0.14px; position: absolute; color: #191919; font-size: 13.47px; font-family: Kanit; font-weight: 400; line-height: 18.86px; word-wrap: break-word">Tempo crítico estimado (P95)</div>
+                                        </div>
+                                        <div style="align-self: stretch; height: 37.28px; position: relative">
+                                            <div style="left: 0px; top: -1.87px; position: absolute; color: #465564; font-size: 31.08px; font-family: Kanit; font-weight: 500; line-height: 37.30px; word-wrap: break-word">4,2h</div>
+                                        </div>
+                                        <div style="align-self: stretch; height: 26.31px; justify-content: flex-start; align-items: center; gap: 10.34px; display: inline-flex">
+                                            <div style="width: 55.49px; height: 26.31px; position: relative; background: #EBF5F0; border-radius: 48286392px">
+                                                <div style="left: 10.34px; top: 1.15px; position: absolute; color: #008241; font-size: 14.09px; font-family: Kanit; font-weight: 500; line-height: 21.14px; word-wrap: break-word">-12%</div>
+                                            </div>
+                                            <div style="width: 220.31px; height: 20.19px; justify-content: flex-start; align-items: flex-start; display: flex">
+                                                <div style="color: #191919; font-size: 13.47px; font-family: Kanit; font-weight: 400; line-height: 20.20px; word-wrap: break-word">Percentil 95 de espera projetada</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div style="flex: 1 1 0; height: 219.97px; padding: 17px; background: white; border-radius: 18.13px; outline: 1.44px #CFD4D9 solid; outline-offset: -1.44px; flex-direction: column; justify-content: space-between; align-items: flex-start; display: inline-flex">
+                                        <div style="align-self: stretch; justify-content: space-between; align-items: center; display: inline-flex">
+                                            <div style="width: 51.81px; height: 51.81px; background: #FEF2F0; border-radius: 12.95px; justify-content: center; align-items: center; display: flex">
+                                                <div style="width: 25.90px; height: 25.90px; position: relative; overflow: hidden">
+                                                    <div style="width: 21.60px; height: 19.44px; left: 2.14px; top: 3.22px; position: absolute; outline: 2.16px #E94F0E solid; outline-offset: -1.08px"></div>
+                                                </div>
+                                            </div>
+                                            <div style="width: 98.15px; height: 22.26px; padding-left: 10.34px; background: rgba(233, 138, 30, 0.08); border-radius: 48286392px; justify-content: flex-start; align-items: center; gap: 5.17px; display: flex">
+                                                <div style="width: 12.95px; height: 12.95px; position: relative; overflow: hidden">
+                                                    <div style="width: 8.63px; height: 10.79px; left: 2.16px; top: 1.08px; position: absolute; outline: 1.08px #D97B0D solid; outline-offset: -0.54px"></div>
+                                                </div>
+                                                <div style="width: 59.34px; height: 17.09px; position: relative">
+                                                    <div style="left: 0px; top: -1.44px; position: absolute; color: #D97B0D; font-size: 11.40px; font-family: Kanit; font-weight: 500; line-height: 17.10px; letter-spacing: 0.46px; word-wrap: break-word">Estimativa</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div style="align-self: stretch; height: 18.84px; position: relative">
+                                            <div style="left: 0px; top: -0.14px; position: absolute; color: #191919; font-size: 13.47px; font-family: Kanit; font-weight: 400; line-height: 18.86px; word-wrap: break-word">Gargalo provável do cenário</div>
+                                        </div>
+                                        <div style="align-self: stretch; height: 37.28px; position: relative">
+                                            <div style="left: 0px; top: -1.87px; position: absolute; color: #465564; font-size: 31.08px; font-family: Kanit; font-weight: 500; line-height: 37.30px; word-wrap: break-word">UTI Adulto</div>
+                                        </div>
+                                        <div style="align-self: stretch; height: 26.31px; justify-content: flex-start; align-items: center; gap: 10.34px; display: inline-flex">
+                                            <div style="padding-left: 8px; padding-right: 8px; padding-top: 1px; padding-bottom: 1px; background: #E94F0E; border-radius: 48286392px; justify-content: center; align-items: center; gap: 10px; display: flex">
+                                                <div style="color: white; font-size: 14.09px; font-family: Kanit; font-weight: 500; line-height: 21.14px; word-wrap: break-word">87% ocupação</div>
+                                            </div>
+                                            <div style="width: 220.31px; height: 20.19px; justify-content: flex-start; align-items: flex-start; display: flex">
+                                                <div style="color: #191919; font-size: 13.47px; font-family: Kanit; font-weight: 400; line-height: 20.20px; word-wrap: break-word">Setor com maior pressão estimada</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div style="align-self: stretch; position: relative; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 8.55px; display: flex">
+                                    <div style="width: 936px; height: 478px; padding-top: 23.39px; padding-bottom: 1.23px; padding-left: 16px; padding-right: 16px; background: white; border-radius: 15.51px; outline: 1.23px #CFD4D9 solid; outline-offset: -1.23px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 22.16px; display: flex">
+                                        <div style="align-self: stretch; height: 43.87px; justify-content: space-between; align-items: center; display: inline-flex">
+                                            <div style="width: 306.26px; height: 43.87px; position: relative">
+                                                <div style="width: 306.26px; height: 25.27px; left: 0px; top: 0px; position: absolute; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                                    <div style="flex: 1 1 0; color: #465564; font-size: 16.84px; font-family: Kanit; font-weight: 500; line-height: 25.26px; word-wrap: break-word">Desempenho Projetado</div>
+                                                </div>
+                                                <div style="width: 306.26px; height: 18.60px; left: 0px; top: 25.27px; position: absolute; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                                    <div style="color: #191919; font-size: 12.41px; font-family: Kanit; font-weight: 400; line-height: 18.61px; word-wrap: break-word">Evolução semanal estimada dos indicadores do cenário</div>
+                                                </div>
+                                            </div>
+                                            <div style="width: 211.17px; height: 27.45px; justify-content: flex-start; align-items: flex-start; gap: 8.85px; display: flex">
+                                                <div style="width: 62.86px; height: 27.45px; position: relative; background: #465564; border-radius: 8.86px">
+                                                    <div style="left: 13.29px; top: 4.42px; position: absolute; text-align: center; color: white; font-size: 12.41px; font-family: Kanit; font-weight: 500; line-height: 18.61px; word-wrap: break-word">12 sem</div>
+                                                </div>
+                                                <div style="width: 65.47px; height: 27.45px; position: relative; background: #F5F5F5; border-radius: 8.86px">
+                                                    <div style="left: 13.29px; top: 4.42px; position: absolute; text-align: center; color: #191919; font-size: 12.41px; font-family: Kanit; font-weight: 500; line-height: 18.61px; word-wrap: break-word">24 sem</div>
+                                                </div>
+                                                <div style="width: 65.15px; height: 27.45px; position: relative; background: #F5F5F5; border-radius: 8.86px">
+                                                    <div style="left: 13.29px; top: 4.42px; position: absolute; text-align: center; color: #191919; font-size: 12.41px; font-family: Kanit; font-weight: 500; line-height: 18.61px; word-wrap: break-word">52 sem</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div style="padding-top: 6px; padding-bottom: 6px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 10px; display: flex">
+                                            <div style="width: 891.85px; height: 310.21px; position: relative; overflow: hidden">
+                                                <div style="left: 56px; top: 257.93px; position: absolute; text-align: center; color: #191919; font-size: 12.19px; font-family: Kanit; font-weight: 400; word-wrap: break-word">Sem 1</div>
+                                                <div style="left: 129.47px; top: 257.93px; position: absolute; text-align: center; color: #191919; font-size: 12.19px; font-family: Kanit; font-weight: 400; word-wrap: break-word">Sem 2</div>
+                                                <div style="left: 202.94px; top: 257.93px; position: absolute; text-align: center; color: #191919; font-size: 12.19px; font-family: Kanit; font-weight: 400; word-wrap: break-word">Sem 3</div>
+                                                <div style="left: 276.97px; top: 257.93px; position: absolute; text-align: center; color: #191919; font-size: 12.19px; font-family: Kanit; font-weight: 400; word-wrap: break-word">Sem 4</div>
+                                                <div style="left: 351.55px; top: 257.93px; position: absolute; text-align: center; color: #191919; font-size: 12.19px; font-family: Kanit; font-weight: 400; word-wrap: break-word">Sem 5</div>
+                                                <div style="left: 424.72px; top: 257.93px; position: absolute; text-align: center; color: #191919; font-size: 12.19px; font-family: Kanit; font-weight: 400; word-wrap: break-word">Sem 6</div>
+                                                <div style="left: 499.60px; top: 257.93px; position: absolute; text-align: center; color: #191919; font-size: 12.19px; font-family: Kanit; font-weight: 400; word-wrap: break-word">Sem 7</div>
+                                                <div style="left: 572.78px; top: 257.93px; position: absolute; text-align: center; color: #191919; font-size: 12.19px; font-family: Kanit; font-weight: 400; word-wrap: break-word">Sem 8</div>
+                                                <div style="left: 646.80px; top: 257.93px; position: absolute; text-align: center; color: #191919; font-size: 12.19px; font-family: Kanit; font-weight: 400; word-wrap: break-word">Sem 9</div>
+                                                <div style="left: 719.22px; top: 257.93px; position: absolute; text-align: center; color: #191919; font-size: 12.19px; font-family: Kanit; font-weight: 400; word-wrap: break-word">Sem 10</div>
+                                                <div style="left: 795.21px; top: 257.93px; position: absolute; text-align: center; color: #191919; font-size: 12.19px; font-family: Kanit; font-weight: 400; word-wrap: break-word">Sem 11</div>
+                                                <div style="left: 855.92px; top: 257.93px; position: absolute; text-align: center; color: #191919; font-size: 12.19px; font-family: Kanit; font-weight: 400; word-wrap: break-word">Sem 12</div>
+                                                <div style="left: 54.54px; top: 244.74px; position: absolute; text-align: right; color: #191919; font-size: 12.19px; font-family: Kanit; font-weight: 400; word-wrap: break-word">0</div>
+                                                <div style="left: 50.21px; top: 182.97px; position: absolute; text-align: right; color: #191919; font-size: 12.19px; font-family: Kanit; font-weight: 400; word-wrap: break-word">25</div>
+                                                <div style="left: 48.49px; top: 121.21px; position: absolute; text-align: right; color: #191919; font-size: 12.19px; font-family: Kanit; font-weight: 400; word-wrap: break-word">50</div>
+                                                <div style="left: 50.46px; top: 59.44px; position: absolute; text-align: right; color: #191919; font-size: 12.19px; font-family: Kanit; font-weight: 400; word-wrap: break-word">75</div>
+                                                <div style="left: 42.96px; top: 1.29px; position: absolute; text-align: right; color: #191919; font-size: 12.19px; font-family: Kanit; font-weight: 400; word-wrap: break-word">100</div>
+                                                <div style="width: 814.29px; height: 254.81px; left: 72.01px; top: 0px; position: absolute; background: black"></div>
+                                                <div style="width: 814.29px; height: 217.41px; left: 72.01px; top: 35.19px; position: absolute; background: linear-gradient(180deg, rgba(0, 130, 65, 0.09) 5%, rgba(0, 130, 65, 0) 95%)"></div>
+                                                <div style="width: 814.29px; height: 39.53px; left: 72.01px; top: 35.19px; position: absolute; outline: 2.22px #008241 solid; outline-offset: -1.11px"></div>
+                                                <div style="width: 814.29px; height: 254.81px; left: 72.01px; top: 0px; position: absolute; background: black"></div>
+                                                <div style="width: 814.29px; height: 217.41px; left: 72.01px; top: 35.19px; position: absolute; background: linear-gradient(180deg, rgba(78, 198, 224, 0.09) 5%, rgba(78, 198, 224, 0) 95%)"></div>
+                                                <div style="width: 814.29px; height: 39.53px; left: 72.01px; top: 35.19px; position: absolute; outline: 2.22px #4EC6E0 solid; outline-offset: -1.11px"></div>
+                                            </div>
+                                            <div style="padding-left: 349px; padding-right: 349px; justify-content: flex-start; align-items: center; gap: 11px; display: inline-flex">
+                                                <div style="width: 91.13px; height: 19.16px; position: relative">
+                                                    <div style="width: 8.85px; height: 8.85px; left: 0px; top: 6.10px; position: absolute; overflow: hidden">
+                                                        <div style="width: 8.85px; height: 2.95px; left: 0px; top: 2.95px; position: absolute; outline: 1.11px #008241 solid; outline-offset: -0.55px"></div>
+                                                    </div>
+                                                    <div style="left: 13.27px; top: 0px; position: absolute; text-align: center; color: #008241; font-size: 12.76px; font-family: Kanit; font-weight: 400; line-height: 19.14px; word-wrap: break-word">Ocupação (%)</div>
+                                                </div>
+                                                <div style="width: 70.24px; height: 19.16px; position: relative">
+                                                    <div style="width: 8.85px; height: 8.85px; left: 0px; top: 6.10px; position: absolute; overflow: hidden">
+                                                        <div style="width: 8.85px; height: 2.95px; left: 0px; top: 2.95px; position: absolute; outline: 1.11px #4EC6E0 solid; outline-offset: -0.55px"></div>
+                                                    </div>
+                                                    <div style="left: 13.27px; top: 0px; position: absolute; text-align: center; color: #4EC6E0; font-size: 12.76px; font-family: Kanit; font-weight: 400; line-height: 19.14px; word-wrap: break-word">Espera (h)</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div style="width: 453px; height: 478px; padding-top: 23.39px; padding-bottom: 1.23px; padding-left: 16px; padding-right: 16px; left: 966.72px; top: -0.27px; position: absolute; background: white; border-radius: 15.51px; outline: 1.23px #CFD4D9 solid; outline-offset: -1.23px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 17.71px; display: flex">
+                                        <div style="align-self: stretch; height: 43.87px; position: relative">
+                                            <div style="width: 571.68px; height: 25.27px; left: 0px; top: 0px; position: absolute; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                                <div style="flex: 1 1 0; color: #465564; font-size: 16.84px; font-family: Kanit; font-weight: 500; line-height: 25.26px; word-wrap: break-word">Desfechos Projetados</div>
+                                            </div>
+                                            <div style="width: 571.68px; height: 18.60px; left: 0px; top: 25.27px; position: absolute; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                                <div style="flex: 1 1 0; color: #191919; font-size: 12.41px; font-family: Kanit; font-weight: 400; line-height: 18.61px; word-wrap: break-word">Estimativa de ocupação e permanência por setor</div>
+                                            </div>
+                                        </div>
+                                        <div style="align-self: stretch; height: 369.85px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 11.08px; display: flex">
+                                            <div style="align-self: stretch; padding-top: 13px; padding-bottom: 13px; border-radius: 11.08px; justify-content: flex-start; align-items: center; gap: 13px; display: inline-flex">
+                                                <div style="width: 44.32px; height: 28.77px; flex-direction: column; justify-content: flex-start; align-items: center; gap: 4.42px; display: inline-flex">
+                                                    <div style="width: 24.43px; height: 19.93px; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                                        <div style="color: #E94F0E; font-size: 13.29px; font-family: Kanit; font-weight: 500; line-height: 19.94px; word-wrap: break-word">87%</div>
+                                                    </div>
+                                                    <div style="width: 44.32px; height: 4.42px; padding-right: 5.77px; background: #F0F0F0; border-radius: 41304916px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                                                        <div style="align-self: stretch; height: 4.42px; position: relative; background: #E94F0E; border-radius: 41304916px"></div>
+                                                    </div>
+                                                </div>
+                                                <div style="flex: 1 1 0; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                                    <div style="justify-content: center; align-items: center; gap: 10px; display: inline-flex">
+                                                        <div style="color: #465564; font-size: 14.18px; font-family: Kanit; font-weight: 400; line-height: 21.27px; word-wrap: break-word">UTI Adulto</div>
+                                                    </div>
+                                                    <div style="height: 17.27px; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                                        <div style="color: #191919; font-size: 11.52px; font-family: Kanit; font-weight: 400; line-height: 17.28px; word-wrap: break-word">30 leitos · Perm. média: 6,2 dias</div>
+                                                    </div>
+                                                </div>
+                                                <div style="width: 15.50px; height: 15.50px; position: relative; overflow: hidden">
+                                                    <div style="width: 12.92px; height: 6.46px; left: 1.29px; top: 4.52px; position: absolute; outline: 1.29px #E94F0E solid; outline-offset: -0.65px"></div>
+                                                    <div style="width: 3.88px; height: 3.88px; left: 10.33px; top: 4.52px; position: absolute; outline: 1.29px #E94F0E solid; outline-offset: -0.65px"></div>
+                                                </div>
+                                            </div>
+                                            <div style="align-self: stretch; height: 65.11px; border-radius: 11.08px; justify-content: flex-start; align-items: center; gap: 13.29px; display: inline-flex">
+                                                <div style="width: 44.32px; height: 28.77px; flex-direction: column; justify-content: flex-start; align-items: center; gap: 4.42px; display: inline-flex">
+                                                    <div style="width: 23.73px; height: 19.93px; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                                        <div style="color: #BE9B5F; font-size: 13.29px; font-family: Kanit; font-weight: 500; line-height: 19.94px; word-wrap: break-word">74%</div>
+                                                    </div>
+                                                    <div style="width: 44.32px; height: 4.42px; padding-right: 11.54px; background: #F0F0F0; border-radius: 41304916px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                                                        <div style="align-self: stretch; height: 4.42px; position: relative; background: #BE9B5F; border-radius: 41304916px"></div>
+                                                    </div>
+                                                </div>
+                                                <div style="flex: 1 1 0; height: 38.53px; position: relative">
+                                                    <div style="width: 458.69px; height: 21.25px; left: 0px; top: 0px; position: absolute">
+                                                        <div style="left: 0px; top: -1.23px; position: absolute; color: #465564; font-size: 14.18px; font-family: Kanit; font-weight: 400; line-height: 21.27px; word-wrap: break-word">Enfermaria Clínica</div>
+                                                    </div>
+                                                    <div style="width: 458.69px; height: 17.27px; left: 0px; top: 21.25px; position: absolute; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                                        <div style="flex: 1 1 0; color: #191919; font-size: 11.52px; font-family: Kanit; font-weight: 400; line-height: 17.28px; word-wrap: break-word">80 leitos · Perm. média: 4,8 dias</div>
+                                                    </div>
+                                                </div>
+                                                <div style="width: 15.50px; height: 15.50px; position: relative; overflow: hidden"></div>
+                                            </div>
+                                            <div style="align-self: stretch; height: 65.11px; border-radius: 11.08px; justify-content: flex-start; align-items: center; gap: 13.29px; display: inline-flex">
+                                                <div style="width: 44.32px; height: 28.77px; flex-direction: column; justify-content: flex-start; align-items: center; gap: 4.42px; display: inline-flex">
+                                                    <div style="width: 24.37px; height: 19.93px; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                                        <div style="color: #E94F0E; font-size: 13.29px; font-family: Kanit; font-weight: 500; line-height: 19.94px; word-wrap: break-word">92%</div>
+                                                    </div>
+                                                    <div style="width: 44.32px; height: 4.42px; padding-right: 3.56px; background: #F0F0F0; border-radius: 41304916px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                                                        <div style="align-self: stretch; height: 4.42px; position: relative; background: #E94F0E; border-radius: 41304916px"></div>
+                                                    </div>
+                                                </div>
+                                                <div style="flex: 1 1 0; height: 38.53px; position: relative">
+                                                    <div style="width: 458.69px; height: 21.25px; left: 0px; top: 0px; position: absolute">
+                                                        <div style="left: 0px; top: -1.23px; position: absolute; color: #465564; font-size: 14.18px; font-family: Kanit; font-weight: 400; line-height: 21.27px; word-wrap: break-word">Pronto Socorro</div>
+                                                    </div>
+                                                    <div style="width: 458.69px; height: 17.27px; left: 0px; top: 21.25px; position: absolute; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                                        <div style="flex: 1 1 0; color: #191919; font-size: 11.52px; font-family: Kanit; font-weight: 400; line-height: 17.28px; word-wrap: break-word">25 leitos · Perm. média: 1,2 dias</div>
+                                                    </div>
+                                                </div>
+                                                <div style="width: 15.50px; height: 15.50px; position: relative; overflow: hidden">
+                                                    <div style="width: 12.92px; height: 6.46px; left: 1.29px; top: 4.52px; position: absolute; outline: 1.29px #E94F0E solid; outline-offset: -0.65px"></div>
+                                                    <div style="width: 3.88px; height: 3.88px; left: 10.33px; top: 4.52px; position: absolute; outline: 1.29px #E94F0E solid; outline-offset: -0.65px"></div>
+                                                </div>
+                                            </div>
+                                            <div style="align-self: stretch; height: 65.11px; border-radius: 11.08px; justify-content: flex-start; align-items: center; gap: 13.29px; display: inline-flex">
+                                                <div style="width: 44.32px; height: 28.77px; flex-direction: column; justify-content: flex-start; align-items: center; gap: 4.42px; display: inline-flex">
+                                                    <div style="width: 24.68px; height: 19.93px; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                                        <div style="color: #008241; font-size: 13.29px; font-family: Kanit; font-weight: 500; line-height: 19.94px; word-wrap: break-word">58%</div>
+                                                    </div>
+                                                    <div style="width: 44.32px; height: 4.42px; padding-right: 18.62px; background: #F0F0F0; border-radius: 41304916px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                                                        <div style="align-self: stretch; height: 4.42px; position: relative; background: #008241; border-radius: 41304916px"></div>
+                                                    </div>
+                                                </div>
+                                                <div style="flex: 1 1 0; height: 38.53px; position: relative">
+                                                    <div style="width: 458.69px; height: 21.25px; left: 0px; top: 0px; position: absolute">
+                                                        <div style="left: 0px; top: -1.23px; position: absolute; color: #465564; font-size: 14.18px; font-family: Kanit; font-weight: 400; line-height: 21.27px; word-wrap: break-word">UTI Pediátrica</div>
+                                                    </div>
+                                                    <div style="width: 458.69px; height: 17.27px; left: 0px; top: 21.25px; position: absolute; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                                        <div style="flex: 1 1 0; color: #191919; font-size: 11.52px; font-family: Kanit; font-weight: 400; line-height: 17.28px; word-wrap: break-word">12 leitos · Perm. média: 5,5 dias</div>
+                                                    </div>
+                                                </div>
+                                                <div style="width: 15.50px; height: 15.50px; position: relative; overflow: hidden">
+                                                    <div style="width: 12.92px; height: 6.46px; left: 1.29px; top: 4.52px; position: absolute; outline: 1.29px #008241 solid; outline-offset: -0.65px"></div>
+                                                    <div style="width: 3.88px; height: 3.88px; left: 10.33px; top: 7.11px; position: absolute; outline: 1.29px #008241 solid; outline-offset: -0.65px"></div>
+                                                </div>
+                                            </div>
+                                            <div style="align-self: stretch; height: 65.11px; border-radius: 11.08px; justify-content: flex-start; align-items: center; gap: 13.29px; display: inline-flex">
+                                                <div style="width: 44.32px; height: 28.77px; flex-direction: column; justify-content: flex-start; align-items: center; gap: 4.42px; display: inline-flex">
+                                                    <div style="width: 24.43px; height: 19.93px; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                                        <div style="color: #008241; font-size: 13.29px; font-family: Kanit; font-weight: 500; line-height: 19.94px; word-wrap: break-word">65%</div>
+                                                    </div>
+                                                    <div style="width: 44.32px; height: 4.42px; padding-right: 15.52px; background: #F0F0F0; border-radius: 41304916px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                                                        <div style="align-self: stretch; height: 4.42px; position: relative; background: #008241; border-radius: 41304916px"></div>
+                                                    </div>
+                                                </div>
+                                                <div style="flex: 1 1 0; height: 38.53px; position: relative">
+                                                    <div style="width: 458.69px; height: 21.25px; left: 0px; top: 0px; position: absolute">
+                                                        <div style="left: 0px; top: -1.23px; position: absolute; color: #465564; font-size: 14.18px; font-family: Kanit; font-weight: 400; line-height: 21.27px; word-wrap: break-word">Centro Cirúrgico</div>
+                                                    </div>
+                                                    <div style="width: 458.69px; height: 17.27px; left: 0px; top: 21.25px; position: absolute; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                                                        <div style="flex: 1 1 0; color: #191919; font-size: 11.52px; font-family: Kanit; font-weight: 400; line-height: 17.28px; word-wrap: break-word">18 leitos · Perm. média: 0,8 dias</div>
+                                                    </div>
+                                                </div>
+                                                <div style="width: 15.50px; height: 15.50px; position: relative; overflow: hidden"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

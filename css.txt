@@ -1,0 +1,839 @@
+// PROJETO FILAS
+color: #191919;
+ font-size: 24px;
+ font-family: Kanit;
+ font-weight: 500;
+ word-wrap: break-word
+---
+// Ambiente de Simulação
+color: #333333;
+ font-size: 15.54px;
+ font-family: Kanit;
+ font-weight: 600;
+ line-height: 23.31px;
+ word-wrap: break-word
+---
+// ·
+color: #191919;
+ font-size: 15.54px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 23.31px;
+ word-wrap: break-word
+---
+// Os valores exibidos são projeções e não representam dados reais
+color: #333333;
+ font-size: 15.54px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 23.31px;
+ word-wrap: break-word
+---
+// Concluída
+color: #2DB39E;
+ font-size: 14.09px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 21.14px;
+ word-wrap: break-word
+---
+// Última simulação: 09/03/2026 às 08:41
+color: #191919;
+ font-size: 12.85px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 19.27px;
+ word-wrap: break-word
+---
+// Arquivos
+color: #191919;
+ font-size: 9.79px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 14.68px;
+ word-wrap: break-word
+---
+// Parâmetros
+color: #191919;
+ font-size: 9.79px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 14.68px;
+ word-wrap: break-word
+---
+// 3
+color: white;
+ font-size: 9.79px;
+ font-family: Kanit;
+ font-weight: 600;
+ line-height: 14.68px;
+ word-wrap: break-word
+---
+// Ajuste
+color: #191919;
+ font-size: 9.79px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 14.68px;
+ word-wrap: break-word
+---
+// Executar
+color: #191919;
+ font-size: 9.79px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 14.68px;
+ word-wrap: break-word
+---
+// 4
+color: white;
+ font-size: 9.79px;
+ font-family: Kanit;
+ font-weight: 600;
+ line-height: 14.68px;
+ word-wrap: break-word
+---
+// 1
+color: black;
+ font-size: 12.43px;
+ font-family: Kanit;
+ font-weight: 600;
+ line-height: 18.65px;
+ word-wrap: break-word
+---
+// Arquivos de Entrada
+color: black;
+ font-size: 13.47px;
+ font-family: Kanit;
+ font-weight: 500;
+ text-transform: uppercase;
+ line-height: 20.20px;
+ letter-spacing: 1.08px;
+ word-wrap: break-word
+---
+// setores.csv
+color: #465564;
+ font-size: 14.92px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 22.38px;
+ word-wrap: break-word
+---
+// Carregado com sucesso
+color: #0D69E3;
+ font-size: 12.43px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 18.65px;
+ word-wrap: break-word
+---
+// matriz.csv
+color: #465564;
+ font-size: 14.92px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 22.38px;
+ word-wrap: break-word
+---
+// Carregado com sucesso
+color: #0D69E3;
+ font-size: 12.43px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 18.65px;
+ word-wrap: break-word
+---
+// 2
+color: black;
+ font-size: 12.43px;
+ font-family: Kanit;
+ font-weight: 600;
+ line-height: 18.65px;
+ word-wrap: break-word
+---
+// Parâmetros Globais
+color: black;
+ font-size: 13.47px;
+ font-family: Kanit;
+ font-weight: 500;
+ text-transform: uppercase;
+ line-height: 20.20px;
+ letter-spacing: 1.08px;
+ word-wrap: break-word
+---
+// Duração (h)
+color: #191919;
+ font-size: 13.47px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 20.20px;
+ word-wrap: break-word
+---
+// 8760
+color: #333333;
+ font-size: 16.58px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 24.87px;
+ word-wrap: break-word
+---
+// Taxa chegada/h
+color: #191919;
+ font-size: 13.47px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 20.20px;
+ word-wrap: break-word
+---
+// 1
+color: #333333;
+ font-size: 16.58px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 24.87px;
+ word-wrap: break-word
+---
+// Nome do cenário
+color: #191919;
+ font-size: 13.47px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 20.20px;
+ word-wrap: break-word
+---
+// teste_base_2
+color: #333333;
+ font-size: 16.58px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 24.87px;
+ word-wrap: break-word
+---
+// 3
+color: #191919;
+ font-size: 12.43px;
+ font-family: Kanit;
+ font-weight: 600;
+ line-height: 18.65px;
+ word-wrap: break-word
+---
+// Ajuste Fino
+color: black;
+ font-size: 13.47px;
+ font-family: Kanit;
+ font-weight: 500;
+ text-transform: uppercase;
+ line-height: 20.20px;
+ letter-spacing: 1.08px;
+ word-wrap: break-word
+---
+// Executar simulação
+color: white;
+ font-size: 16.16px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 24.25px;
+ word-wrap: break-word
+---
+// Limpar
+color: #191919;
+ font-size: 14.51px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 21.76px;
+ word-wrap: break-word
+---
+// Restaurar
+color: #191919;
+ font-size: 14.51px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 21.76px;
+ word-wrap: break-word
+---
+// Simulação de Cenário Operacional
+color: #465564;
+ font-size: 27.98px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 41.96px;
+ word-wrap: break-word
+---
+// Projeções geradas a partir dos arquivos de entrada e parâmetros definidos. Não representam monitoramento em tempo real.
+color: #191919;
+ font-size: 16.16px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 25.86px;
+ word-wrap: break-word
+---
+// Exportar resultado
+color: white;
+ font-size: 16.16px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 24.25px;
+ letter-spacing: 0.65px;
+ word-wrap: break-word
+---
+// Resumo do cenário
+color: #465564;
+ font-size: 16.99px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 25.49px;
+ word-wrap: break-word
+---
+// Cenário
+color: #191919;
+ font-size: 12.43px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 18.65px;
+ word-wrap: break-word
+---
+// teste_base_2
+color: #465564;
+ font-size: 16.16px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 24.25px;
+ word-wrap: break-word
+---
+// Duração simulada
+color: #191919;
+ font-size: 12.43px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 18.65px;
+ word-wrap: break-word
+---
+// 8.760 h
+color: #465564;
+ font-size: 16.16px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 24.25px;
+ word-wrap: break-word
+---
+// Taxa de chegada
+color: #191919;
+ font-size: 12.43px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 18.65px;
+ word-wrap: break-word
+---
+// 1/h
+color: #465564;
+ font-size: 16.16px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 24.25px;
+ word-wrap: break-word
+---
+// Arquivos
+color: #191919;
+ font-size: 12.43px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 18.65px;
+ word-wrap: break-word
+---
+// setores.csv, matriz.csv
+color: #2DB39E;
+ font-size: 16.16px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 24.25px;
+ word-wrap: break-word
+---
+// Ajuste fino
+color: #191919;
+ font-size: 12.43px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 18.65px;
+ word-wrap: break-word
+---
+// Não aplicado
+color: #191919;
+ font-size: 16.16px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 24.25px;
+ word-wrap: break-word
+---
+// Status
+color: #191919;
+ font-size: 12.43px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 18.65px;
+ word-wrap: break-word
+---
+// Concluída
+color: #2DB39E;
+ font-size: 16.16px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 24.25px;
+ word-wrap: break-word
+---
+// Visão do Cenário
+color: #008241;
+ font-size: 16.99px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 25.49px;
+ word-wrap: break-word
+---
+// Detalhamento da Simulação
+color: #191919;
+ font-size: 16.99px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 25.49px;
+ word-wrap: break-word
+---
+// Comparação de Cenários
+color: #191919;
+ font-size: 16.99px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 25.49px;
+ word-wrap: break-word
+---
+// Estimativa
+color: #D97B0D;
+ font-size: 11.40px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 17.10px;
+ letter-spacing: 0.46px;
+ word-wrap: break-word
+---
+// Atendimentos estimados no cenário
+color: #191919;
+ font-size: 13.47px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 18.86px;
+ word-wrap: break-word
+---
+// 12.847
+color: #465564;
+ font-size: 31.08px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 37.30px;
+ word-wrap: break-word
+---
+// +3,2%
+color: #008241;
+ font-size: 14.09px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 21.14px;
+ word-wrap: break-word
+---
+// Total projetado no período simulado
+color: #191919;
+ font-size: 13.47px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 20.20px;
+ word-wrap: break-word
+---
+// Estimativa
+color: #D97B0D;
+ font-size: 11.40px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 17.10px;
+ letter-spacing: 0.46px;
+ word-wrap: break-word
+---
+// Tempo crítico estimado (P95)
+color: #191919;
+ font-size: 13.47px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 18.86px;
+ word-wrap: break-word
+---
+// 4,2h
+color: #465564;
+ font-size: 31.08px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 37.30px;
+ word-wrap: break-word
+---
+// -12%
+color: #008241;
+ font-size: 14.09px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 21.14px;
+ word-wrap: break-word
+---
+// Percentil 95 de espera projetada
+color: #191919;
+ font-size: 13.47px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 20.20px;
+ word-wrap: break-word
+---
+// Estimativa
+color: #D97B0D;
+ font-size: 11.40px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 17.10px;
+ letter-spacing: 0.46px;
+ word-wrap: break-word
+---
+// Gargalo provável do cenário
+color: #191919;
+ font-size: 13.47px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 18.86px;
+ word-wrap: break-word
+---
+// UTI Adulto
+color: #465564;
+ font-size: 31.08px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 37.30px;
+ word-wrap: break-word
+---
+// 87% ocupação
+color: white;
+ font-size: 14.09px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 21.14px;
+ word-wrap: break-word
+---
+// Setor com maior pressão estimada
+color: #191919;
+ font-size: 13.47px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 20.20px;
+ word-wrap: break-word
+---
+// Desempenho Projetado
+color: #465564;
+ font-size: 16.84px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 25.26px;
+ word-wrap: break-word
+---
+// Evolução semanal estimada dos indicadores do cenário
+color: #191919;
+ font-size: 12.41px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 18.61px;
+ word-wrap: break-word
+---
+// 12 sem
+color: white;
+ font-size: 12.41px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 18.61px;
+ word-wrap: break-word
+---
+// 24 sem
+color: #191919;
+ font-size: 12.41px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 18.61px;
+ word-wrap: break-word
+---
+// 52 sem
+color: #191919;
+ font-size: 12.41px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 18.61px;
+ word-wrap: break-word
+---
+// Sem 1
+color: #191919;
+ font-size: 12.19px;
+ font-family: Kanit;
+ font-weight: 400;
+ word-wrap: break-word
+---
+// Sem 2
+color: #191919;
+ font-size: 12.19px;
+ font-family: Kanit;
+ font-weight: 400;
+ word-wrap: break-word
+---
+// Sem 3
+color: #191919;
+ font-size: 12.19px;
+ font-family: Kanit;
+ font-weight: 400;
+ word-wrap: break-word
+---
+// Sem 4
+color: #191919;
+ font-size: 12.19px;
+ font-family: Kanit;
+ font-weight: 400;
+ word-wrap: break-word
+---
+// Sem 5
+color: #191919;
+ font-size: 12.19px;
+ font-family: Kanit;
+ font-weight: 400;
+ word-wrap: break-word
+---
+// Sem 6
+color: #191919;
+ font-size: 12.19px;
+ font-family: Kanit;
+ font-weight: 400;
+ word-wrap: break-word
+---
+// Sem 7
+color: #191919;
+ font-size: 12.19px;
+ font-family: Kanit;
+ font-weight: 400;
+ word-wrap: break-word
+---
+// Sem 8
+color: #191919;
+ font-size: 12.19px;
+ font-family: Kanit;
+ font-weight: 400;
+ word-wrap: break-word
+---
+// Sem 9
+color: #191919;
+ font-size: 12.19px;
+ font-family: Kanit;
+ font-weight: 400;
+ word-wrap: break-word
+---
+// Sem 10
+color: #191919;
+ font-size: 12.19px;
+ font-family: Kanit;
+ font-weight: 400;
+ word-wrap: break-word
+---
+// Sem 11
+color: #191919;
+ font-size: 12.19px;
+ font-family: Kanit;
+ font-weight: 400;
+ word-wrap: break-word
+---
+// Sem 12
+color: #191919;
+ font-size: 12.19px;
+ font-family: Kanit;
+ font-weight: 400;
+ word-wrap: break-word
+---
+// 0
+color: #191919;
+ font-size: 12.19px;
+ font-family: Kanit;
+ font-weight: 400;
+ word-wrap: break-word
+---
+// 25
+color: #191919;
+ font-size: 12.19px;
+ font-family: Kanit;
+ font-weight: 400;
+ word-wrap: break-word
+---
+// 50
+color: #191919;
+ font-size: 12.19px;
+ font-family: Kanit;
+ font-weight: 400;
+ word-wrap: break-word
+---
+// 75
+color: #191919;
+ font-size: 12.19px;
+ font-family: Kanit;
+ font-weight: 400;
+ word-wrap: break-word
+---
+// 100
+color: #191919;
+ font-size: 12.19px;
+ font-family: Kanit;
+ font-weight: 400;
+ word-wrap: break-word
+---
+// Ocupação (%)
+color: #008241;
+ font-size: 12.76px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 19.14px;
+ word-wrap: break-word
+---
+// Espera (h)
+color: #4EC6E0;
+ font-size: 12.76px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 19.14px;
+ word-wrap: break-word
+---
+// Desfechos Projetados
+color: #465564;
+ font-size: 16.84px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 25.26px;
+ word-wrap: break-word
+---
+// Estimativa de ocupação e permanência por setor
+color: #191919;
+ font-size: 12.41px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 18.61px;
+ word-wrap: break-word
+---
+// 87%
+color: #E94F0E;
+ font-size: 13.29px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 19.94px;
+ word-wrap: break-word
+---
+// UTI Adulto
+color: #465564;
+ font-size: 14.18px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 21.27px;
+ word-wrap: break-word
+---
+// 30 leitos · Perm. média: 6,2 dias
+color: #191919;
+ font-size: 11.52px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 17.28px;
+ word-wrap: break-word
+---
+// 74%
+color: #BE9B5F;
+ font-size: 13.29px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 19.94px;
+ word-wrap: break-word
+---
+// Enfermaria Clínica
+color: #465564;
+ font-size: 14.18px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 21.27px;
+ word-wrap: break-word
+---
+// 80 leitos · Perm. média: 4,8 dias
+color: #191919;
+ font-size: 11.52px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 17.28px;
+ word-wrap: break-word
+---
+// 92%
+color: #E94F0E;
+ font-size: 13.29px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 19.94px;
+ word-wrap: break-word
+---
+// Pronto Socorro
+color: #465564;
+ font-size: 14.18px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 21.27px;
+ word-wrap: break-word
+---
+// 25 leitos · Perm. média: 1,2 dias
+color: #191919;
+ font-size: 11.52px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 17.28px;
+ word-wrap: break-word
+---
+// 58%
+color: #008241;
+ font-size: 13.29px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 19.94px;
+ word-wrap: break-word
+---
+// UTI Pediátrica
+color: #465564;
+ font-size: 14.18px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 21.27px;
+ word-wrap: break-word
+---
+// 12 leitos · Perm. média: 5,5 dias
+color: #191919;
+ font-size: 11.52px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 17.28px;
+ word-wrap: break-word
+---
+// 65%
+color: #008241;
+ font-size: 13.29px;
+ font-family: Kanit;
+ font-weight: 500;
+ line-height: 19.94px;
+ word-wrap: break-word
+---
+// Centro Cirúrgico
+color: #465564;
+ font-size: 14.18px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 21.27px;
+ word-wrap: break-word
+---
+// 18 leitos · Perm. média: 0,8 dias
+color: #191919;
+ font-size: 11.52px;
+ font-family: Kanit;
+ font-weight: 400;
+ line-height: 17.28px;
+ word-wrap: break-word
